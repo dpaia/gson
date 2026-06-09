@@ -7,7 +7,9 @@
   "instance_id": "google__gson-1391",
   "base_commit": "3f4ac29f9112799a7374a99b18acabd0232ff075",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "gson:com.google.gson.functional.ReusedTypeVariablesFullyResolveTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
