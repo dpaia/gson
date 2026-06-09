@@ -7,7 +7,9 @@
   "instance_id": "google__gson-1555",
   "base_commit": "aa236ec38d39f434c1641aeaef9241aec18affde",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "gson:com.google.gson.functional.JsonAdapterSerializerDeserializerTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
