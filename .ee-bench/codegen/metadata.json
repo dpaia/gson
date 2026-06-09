@@ -7,7 +7,9 @@
   "instance_id": "google__gson-1093",
   "base_commit": "0aaef0fd1bb1b9729543dc40168adfb829eb75a4",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "gson:com.google.gson.stream.JsonWriterTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
