@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "benchmark_type": "codegen",
+  "language": "java",
+  "build_system": "maven",
+  "jvm_version": "11",
+  "instance_id": "google__gson-1555",
+  "base_commit": "aa236ec38d39f434c1641aeaef9241aec18affde",
+  "expected": {
+    "fail_to_pass": [],
+    "pass_to_pass": []
+  },
+  "environment": {
+    "project_root": "/evaluation-project",
+    "is_maven": true
+  }
+}
